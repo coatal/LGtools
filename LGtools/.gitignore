@@ -1,0 +1,13 @@
+# Xcode
+build/
+*.xcarchive
+*.ipa
+*.xcuserstate
+xcuserdata/
+*.xcworkspace/xcuserdata/
+
+# macOS
+.DS_Store
+
+# Export options
+exportOptions.plist
